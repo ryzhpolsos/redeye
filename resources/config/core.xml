@@ -1,6 +1,6 @@
 <core>
     <explorerIntegration>
-        <enable>true</enable>
+        <enable>false</enable>
         <timeout>2000</timeout>
     </explorerIntegration>
     <windowManager>
